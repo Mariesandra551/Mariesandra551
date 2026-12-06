@@ -1,7 +1,8 @@
 - 👋 Hi, I’m @Mariesandra551
-- 👀 I’m interested in Computer science and expecially software engineering/development in fintech
-- 🌱 I’m currently learning Computer science and Economics
-- 💞️ I’m looking to collaborate on any software engineering projects
+- 👀 Software Engineer
+- McGill Software Eng & Economics
+- Ex-AWS SDE Intern
+- Building AI-powered solutions, scalable backend systems & cloud infrastructure.
 - 📫 How to reach me mariesandra551@gmail.com
 
 <!---
